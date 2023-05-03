@@ -12,5 +12,5 @@ Welcome to Croc Test Run! Here is everything you'll need to check out my level.
 
  <br/>
     <p align="center">
-  <img width="1000" height="1000" src="https://github.com/StarWolfSummit/CrocTestRun/blob/main/CrocTestRun%20Screenshots/Detailed%20Screenshots.jpg">
+  <img width="1317" height="3168" src="https://github.com/StarWolfSummit/CrocTestRun/blob/main/CrocTestRun%20Screenshots/Detailed%20Screenshots.jpg">
 </p>
