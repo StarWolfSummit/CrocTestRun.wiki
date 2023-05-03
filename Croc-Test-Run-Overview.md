@@ -8,7 +8,6 @@ Welcome to Croc Test Run! Here is everything you'll need to check out my level.
 
 - [Devlog](https://github.com/StarWolfSummit/CrocTestRun/wiki/Devlog)
 
-- [Link to my github page for Croc Test Run](https://github.com/StarWolfSummit/CrocTestRun)
 
  <br/>
     <p align="center">
